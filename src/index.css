@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+  --card: #ffffff;
+
+  --border: #d1d5db;     
+  --primary: #111111;
+  --secondary: #f3f4f6;  
+  --danger: #dc2626;
+
+  --radius: 8px;
+}
+
+
+.dark {
+  --bg: #09090b;
+  --text: #fafafa;
+  --card: #111827;
+
+  --border: #27272a;    
+  --primary: #fafafa;
+  --secondary: #1b7aff;
+  --danger: #991b1b;
+}
+
+@layer base {
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+  }
+
+  * {
+    border-color: var(--border);
+  }
+}
+@layer components {
+  .card {
+    background-color: var(--card);
+    border-radius: var(--radius);
+  }
+
+  .btn {
+    @apply px-4 py-2 rounded;
+    background-color: var(--primary);
+    color: var(--text);
+  }
+
+  .btn-secondary {
+    background-color: var(--secondary);
+    color: var(--text);
+  }
+
+  .btn-danger {
+    background-color: var(--danger);
+    color: #fff;
+  }
+}
